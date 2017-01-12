@@ -1,1 +1,0 @@
-I don't have notes yet. I missed class that day.
