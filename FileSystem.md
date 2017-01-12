@@ -1,21 +1,22 @@
 ![Windows file system](https://www.ugrad.cs.ubc.ca/~cs219/CourseNotes/Windows/images/explorer.jpg)
 ## root of windows: 
 
-*C:\
+C:\
 
-*C:\users\ User data\ document; pictures...
+C:\users\ User data\ document; pictures...
 
-*(C:\users\Gloria\document.....)
+(C:\users\Gloria\document.....)
+
 
 DLL= Dynamic linking library ->links between applications to oprating system. (programming langrages) actions
 
-*\windows
+\windows
 
-*\program Files
+\program Files
 
-*\program files X86 (65bit or 32bit)
+\program files X86 (65bit or 32bit)
 
-*\logs
+\logs
 
 ***
 
@@ -24,18 +25,18 @@ DLL= Dynamic linking library ->links between applications to oprating system. (p
 ![Linux file system](https://blackmoreops.com/wp-content/uploads/2015/02/Linux-file-system-hierarchy-Linux-file-structure-optimized.jpg)
 ### Root of Linux
 
-*/
+/
 
-*"root"
+"root"
 
-*/home/Gloria/Desktop
+/home/Gloria/Desktop
 
-*            /Documents
+            /Documents
 
-*            /Pictures...
+            /Pictures...
 
-*/lib (Stands for library)
+/lib (Stands for library)
 
-*/bin (Stands for binary)
+/bin (Stands for binary)
 
-*/var/log
+/var/log
