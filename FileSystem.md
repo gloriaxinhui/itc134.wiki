@@ -1,3 +1,4 @@
+![Windows file system](https://www.ugrad.cs.ubc.ca/~cs219/CourseNotes/Windows/images/explorer.jpg)
 ## root of windows: 
 *C:\
 *C:\users\ User data\ document; pictures...
