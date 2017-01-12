@@ -1,1 +1,1 @@
-[notes](/notes)
+[notes](gloriaxinhui/itc134/wiki/notes)
