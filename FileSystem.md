@@ -12,7 +12,7 @@ DLL= Dynamic linking library ->links between applications to oprating system. (p
 
 ***
 
-
+![Linux file system](https://blackmoreops.com/wp-content/uploads/2015/02/Linux-file-system-hierarchy-Linux-file-structure-optimized.jpg)
 ### Root of Linux
 */
 *"root"
