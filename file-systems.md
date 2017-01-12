@@ -1,4 +1,4 @@
-root of windows: 
+## root of windows: 
 *C:\
 *C:\users\ User data\ document; pictures...
 *(C:\users\Gloria\document.....)
@@ -12,7 +12,7 @@ DLL= Dynamic linking library ->links between applications to oprating system. (p
 ***
 
 
-Root of Linux
+### Root of Linux
 */
 *"root"
 */home/Gloria/Desktop
