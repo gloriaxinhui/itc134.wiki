@@ -1,1 +1,1 @@
-[notes](gloriaxinhui/itc134/wiki/notes)
+[notes](https://github.com/gloriaxinhui/itc134/wiki/notes)
