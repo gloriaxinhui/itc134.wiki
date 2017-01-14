@@ -1,0 +1,1 @@
+I don't have notes. I registered class on the second week. 
