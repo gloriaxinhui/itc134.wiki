@@ -12,3 +12,4 @@
 ```
       example:
       student@mysql-debian:~$ ps aux | grep term
+      student 13675  0.2 0.6
