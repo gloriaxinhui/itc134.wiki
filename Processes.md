@@ -12,4 +12,6 @@
 ```
       example:
       student@mysql-debian:~$ ps aux | grep term
-      student 13675  0.2 0.6
+      student 13675  0.2 0.6 413440 
+
+   * For a visualization of process inheritance 
