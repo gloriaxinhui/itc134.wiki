@@ -1,6 +1,6 @@
 # History of Operating System
 
-In the beginning, computers are Main frames without operating systems that relied on punch cards input. 
+* In the beginning, computers are Main frames without operating systems that relied on punch cards input. 
 
 * 1948   First computer was developed by Victorian University
 
@@ -12,10 +12,24 @@ In the beginning, computers are Main frames without operating systems that relie
   
   "Unix proved popular because it was easy to obtain, easily modified and completely free."
 
+* 1970s -Bit processors emerged
 
-Source: 
+* 1981 Xerox developed stars office information system. 
+
+  gives apple idea of operating system with graphical user interface.
+
+  icons were born!!!
+
+* 1984 apple system 1.0
+
+* 2000 windows 2000 and XP released
+
+
+[Source](https://www.youtube.com/watch?v=BTQ6HtCkSBQ)
+
 ***
 
 
 # History of Internet
 
+[Source](https://www.youtube.com/watch?v=9hIQjrMHTv4)
