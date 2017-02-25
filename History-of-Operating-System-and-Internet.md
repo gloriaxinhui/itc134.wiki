@@ -19,8 +19,6 @@
 
 * 2000 windows 2000 and XP released
 
-[Source](https://www.youtube.com/watch?v=BTQ6HtCkSBQ)
-
 ***
 
 # History of Internet
@@ -45,6 +43,6 @@
 
 * inspired by the CYCLADES, phone company developed X.25 protocol.
 * DARPA's transformation control protocol was to connect the computers from gateway. 
-* TCP merged. Creating the INTERNET!!!
+* TCP merged. TCP IP Protocol. Creating the INTERNET!!!
 
-[Source](https://www.youtube.com/watch?v=9hIQjrMHTv4)
+* 1990 upnet hardware was removed and INTERNET was up and running!
