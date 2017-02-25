@@ -19,6 +19,8 @@
 
 * 2000 windows 2000 and XP released
 
+[Source: history of Operating System](https://www.youtube.com/watch?v=BTQ6HtCkSBQ)
+
 ***
 
 # History of Internet
@@ -46,3 +48,5 @@
 * TCP merged. TCP IP Protocol. Creating the INTERNET!!!
 
 * 1990 upnet hardware was removed and INTERNET was up and running!
+
+[Source: history of Internet](https://www.youtube.com/watch?v=9hIQjrMHTv4)
