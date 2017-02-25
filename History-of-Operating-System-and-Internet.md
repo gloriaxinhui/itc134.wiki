@@ -1,3 +1,5 @@
+# History of Operating System
+
 In the beginning, computers are Main frames without operating systems that relied on punch cards input. 
 
 * 1948   First computer was developed by Victorian University
@@ -7,3 +9,11 @@ In the beginning, computers are Main frames without operating systems that relie
   later in the decade, Unix changed everything.
 
   AT&T developed a "mini" computer.
+
+
+
+***
+
+
+# History of Internet
+
