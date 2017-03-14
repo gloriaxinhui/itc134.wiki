@@ -19,5 +19,10 @@ comment for the change
  git config --global user.name gloriaxinhui
 use this if doesn't work
 
+who 
+list users
+
+pkill -u student
+kill the user of your choice
 
 
